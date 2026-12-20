@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potharaju Ruchitha | Computer Science graduate</title>
+<meta name="description" content="Portfolio of Potharaju Ruchitha, B.Tech Computer Science graduate (2026) in Hyderabad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@400;600;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- CSS: controls how the page looks. The id lets JavaScript switch it off (see the script at the bottom). -->
+<style id="page-css">
+  /* Colours are stored as variables so light and dark mode only change them in one place */
+  :root {
+    --paper: #F7F8FA;
+    --ink: #1F2A44;
+    --muted: #55607a;
+    --accent: #0B6E6E;
+    --line: #d8dce6;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #12161F;
+      --ink: #E6E9F0;
+      --muted: #9aa3b5;
+      --accent: #5cc4c0;
+      --line: #2a3142;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Literata", Georgia, serif;
+    font-size: 1.05rem;
+    line-height: 1.65;
+  }
+
+  /* One narrow column keeps lines short and easy to read */
+  main, header, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  header { padding-top: 3rem; padding-bottom: 1rem; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.1; margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+  .intro { font-size: 1.2rem; color: var(--muted); margin: 0 0 1.5rem; }
+
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 0.75rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 0 0 0.15rem; }
+  p { margin: 0 0 1rem; }
+
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  button {
+    font-family: "Work Sans", system-ui, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--paper);
+    background: var(--ink);
+    border: 0;
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+    cursor: pointer;
+  }
+  button.quiet { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+
+  /* Skills: a label on the left, the list on the right */
+  dl { margin: 0; display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.6rem 1rem; }
+  dt { font-family: "Work Sans", system-ui, sans-serif; font-weight: 600; }
+  dd { margin: 0; }
+
+  /* Projects: plain list with a line between items, no boxes */
+  .projects { list-style: none; margin: 0; padding: 0; }
+  .projects li { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+  .projects li:last-child { border-bottom: 0; }
+  .tools { font-family: "Work Sans", system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
+
+  .contact-row { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+  #copy-status { color: var(--muted); font-family: "Work Sans", system-ui, sans-serif; font-size: 0.9rem; }
+
+  footer { padding-top: 2rem; padding-bottom: 3rem; color: var(--muted); font-size: 0.9rem; }
+
+  /* Small screens: stack the skills labels above their lists */
+  @media (max-width: 34rem) {
+    dl { grid-template-columns: 1fr; gap: 0.1rem; }
+    dd { margin-bottom: 0.7rem; }
+  }
+</style>
+</head>
+
+<!-- HTML: the structure and content of the page -->
+<body>
+<header>
+  <h1>Potharaju Ruchitha</h1>
+  <p class="intro">Computer Science graduate (2026) in Hyderabad. I build small Python and web tools, and I care about getting the details right.</p>
+  <!-- JavaScript below makes this button switch the CSS off and on -->
+  <button type="button" class="quiet" id="css-toggle" aria-pressed="false">Turn styling off</button>
+</header>
+
+<main>
+  <section aria-labelledby="about">
+    <h2 id="about">About</h2>
+    <p>I explain technical problems in plain language, record information accurately, and pass unresolved issues to the right team with clear recommendations. I am looking for an entry-level role where I can keep learning new tools and processes.</p>
+  </section>
+
+  <section aria-labelledby="skills">
+    <h2 id="skills">Skills</h2>
+    <dl>
+      <dt>Web</dt>
+      <dd>HTML, CSS, JavaScript (basic)</dd>
+      <dt>Python and data</dt>
+      <dd>Python, BeautifulSoup, Pandas, SQL (MySQL), Git and GitHub</dd>
+      <dt>Office and design</dt>
+      <dd>Excel (formulas, pivot tables), Word, Outlook, Adobe Photoshop</dd>
+      <dt>AI tools</dt>
+      <dd>Microsoft Copilot, ChatGPT, Claude</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+    <ul class="projects">
+      <li>
+        <h3>Web Data Extraction Tool</h3>
+        <p class="tools">Python, BeautifulSoup, Pandas</p>
+        <p>Pulls content from web pages and organises it into structured, accurate datasets. Every issue and its fix is logged to reduce repeated errors.</p>
+      </li>
+      <li>
+        <h3>AI Chatbot: Intent Classification</h3>
+        <p class="tools">Python, NLP</p>
+        <p>Reads free-text questions and identifies what the person is asking for. Tested with varied sample inputs, with the logic and error handling documented for handoff.</p>
+      </li>
+      <li>
+        <h3>This page</h3>
+        <p class="tools">HTML, CSS, JavaScript</p>
+        <p>HTML holds the content, CSS sets the look, and JavaScript adds the behaviour. Use the button at the top to switch the CSS off and see the HTML on its own.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <p>B.Tech, Computer Science and Engineering, CMR College of Engineering and Technology, Hyderabad (2022 to 2026).</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <div class="contact-row">
+      <a href="mailto:ruchithavarma25@gmail.com">ruchithavarma25@gmail.com</a>
+      <button type="button" id="copy-email">Copy email</button>
+      <span id="copy-status" role="status"></span>
+    </div>
+    <p style="margin-top:1rem"><a href="https://linkedin.com/in/potharaju-ruchitha-5a525b2a6">LinkedIn profile</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; <span id="year">2026</span> Potharaju Ruchitha</p>
+</footer>
+
+<!-- JavaScript: the behaviour of the page -->
+<script>
+  // 1. Switch the CSS off and on to show what the HTML looks like by itself
+  const cssToggle = document.getElementById("css-toggle");
+  const pageCss = document.getElementById("page-css");
+
+  cssToggle.addEventListener("click", () => {
+    const turningOff = !pageCss.disabled;
+    pageCss.disabled = turningOff;
+    cssToggle.textContent = turningOff ? "Turn styling on" : "Turn styling off";
+    cssToggle.setAttribute("aria-pressed", String(turningOff));
+  });
+
+  // 2. Copy the email address and confirm it
+  const copyButton = document.getElementById("copy-email");
+  const copyStatus = document.getElementById("copy-status");
+
+  copyButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText("ruchithavarma25@gmail.com");
+      copyStatus.textContent = "Email copied.";
+    } catch (error) {
+      copyStatus.textContent = "Could not copy. Select the email above instead.";
+    }
+  });
+
+  // 3. Keep the footer year current
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
